@@ -1,0 +1,10 @@
+*.gguf
+*.safetensors
+*.zip
+*.bin
+Model/
+adapters/
+checkpoints/
+.env
+__pycache__/
+.ipynb_checkpoints/
